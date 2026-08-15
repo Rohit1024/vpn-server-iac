@@ -6,13 +6,13 @@ variable "project_id" {
 variable "region" {
   description = "Target GCP Region for the VPN node and subnet"
   type        = string
-  default     = "asia-southeast1"
+  default     = "us-central1"
 }
 
 variable "zone" {
   description = "Target GCP Zone for the VM instance"
   type        = string
-  default     = "asia-southeast1-c"
+  default     = "us-central1-a"
 }
 
 variable "deployment_id" {
